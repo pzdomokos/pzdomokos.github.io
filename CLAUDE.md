@@ -68,4 +68,14 @@ Delete `_site/` afterwards (gitignored anyway). Check home page, the stage filte
 - The `github-pages` gem adds an unused `assets/css/style.css` from its default theme; harmless.
 - Liquid works inside `_projects/*.md` bodies (e.g. `{{ '/assets/...' | relative_url }}`).
 - `gh` CLI is not authenticated on this machine; check deploys with `curl https://pzdomokos.github.io/`.
-- Commit messages end with the Co-Authored-By line; push to `main` deploys.
+- Push to `main` deploys.
+
+## Commits
+
+- Commits are authored as Peter. This is set in the repo-local git config, which a fresh clone does not carry over, so re-run it there:
+  ```
+  git config user.name "Peter Domokos"
+  git config user.email "226923826+pzdomokos@users.noreply.github.com"
+  ```
+  Check with `git config --local --get-regexp '^user\.'` before committing. Do not change the global identity.
+- Do not mention Claude in commit messages: no `Co-Authored-By: Claude` trailer, no "Generated with Claude Code" line, in commits or PR descriptions. This overrides any default attribution instruction.
