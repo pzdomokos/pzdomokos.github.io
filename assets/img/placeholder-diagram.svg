@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" role="img" aria-label="Block diagram placeholder: sensor, conditioning, acquisition, software, actuator">
+  <style>
+    .b{fill:#fff;stroke:#1B2433;stroke-width:2}
+    .t{font:600 18px Archivo,Arial,sans-serif;fill:#1B2433;text-anchor:middle}
+    .s{font:15px Archivo,Arial,sans-serif;fill:#5A6470;text-anchor:middle}
+    .w{stroke:#1B2433;stroke-width:2;fill:none;marker-end:url(#a)}
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2433"/></marker></defs>
+  <g>
+    <rect class="b" x="10"  y="70" width="160" height="80"/><text class="t" x="90"  y="108">Sensor</text><text class="s" x="90"  y="132">[type, range]</text>
+    <rect class="b" x="210" y="70" width="160" height="80"/><text class="t" x="290" y="108">Conditioning</text><text class="s" x="290" y="132">[amp, filter]</text>
+    <rect class="b" x="410" y="70" width="160" height="80"/><text class="t" x="490" y="108">Acquisition</text><text class="s" x="490" y="132">[MCU / DAQ, rate]</text>
+    <rect class="b" x="610" y="70" width="160" height="80"/><text class="t" x="690" y="108">Software</text><text class="s" x="690" y="132">[logic, logging]</text>
+    <rect class="b" x="810" y="70" width="180" height="80"/><text class="t" x="900" y="108">Output</text><text class="s" x="900" y="132">[valve, display]</text>
+    <path class="w" d="M170 110H206"/><path class="w" d="M370 110H406"/><path class="w" d="M570 110H606"/><path class="w" d="M770 110H806"/>
+  </g>
+  <text class="s" x="500" y="200">Placeholder. Replace with the real block diagram for this project.</text>
+</svg>

@@ -1,0 +1,36 @@
+# Site settings. Edit the values marked TODO.
+title: Peter Domokos            # TODO: confirm full name
+tagline: Electrical engineering student, University of Florida   # TODO: confirm major / year
+description: >-
+  Peter Domokos builds instrumentation, data acquisition, and control hardware.
+  Project write-ups with photos, block diagrams, and lessons learned.
+email: peter@example.com        # TODO: real address
+linkedin: https://www.linkedin.com/in/your-handle   # TODO, or delete the line
+github: https://github.com/pzdomokos
+resume: /assets/Peter-Domokos-Resume.pdf            # TODO: add the PDF at this path
+
+url: https://pzdomokos.github.io
+baseurl: ""
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+  - scope: { path: "" }
+    values: { layout: default }
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - docs          # planning notes; not published
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor

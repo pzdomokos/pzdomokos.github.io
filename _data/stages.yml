@@ -1,0 +1,17 @@
+# The signal chain shown on the home page. Each project lists the stages it covers
+# in its front matter (stages: [sense, acquire]). Order here is the order on the page.
+- id: sense
+  name: Sense
+  detail: Pressure transducers, thermocouples, RTDs, load cells, accelerometers
+- id: condition
+  name: Condition
+  detail: Amplifiers, filters, bridge circuits, isolation, power
+- id: acquire
+  name: Acquire
+  detail: DAQ hardware, microcontrollers, sampling, logging
+- id: control
+  name: Control
+  detail: PLC and microcontroller logic, interlocks, operator screens
+- id: actuate
+  name: Actuate
+  detail: Solenoid valves, motors, relays, VFDs, heaters

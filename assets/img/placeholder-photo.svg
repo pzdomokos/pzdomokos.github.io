@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Photo placeholder">
+  <rect width="1200" height="900" fill="#E3E8EC"/>
+  <g stroke="#C9D1D8" stroke-width="2">
+    <path d="M0 0L1200 900M1200 0L0 900"/>
+  </g>
+  <rect x="380" y="380" width="440" height="140" fill="#E3E8EC"/>
+  <text x="600" y="440" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="40" font-weight="700" fill="#5A6470">Photo to come</text>
+  <text x="600" y="488" text-anchor="middle" font-family="Archivo, Arial, sans-serif" font-size="26" fill="#5A6470">1200 × 900 px, 4:3</text>
+</svg>

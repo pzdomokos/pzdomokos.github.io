@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{%- assign projects = site.projects | sort: "order" -%}
+<article class="project">
+  <header class="wrap project__head">
+    <a class="backlink" href="{{ '/#projects' | relative_url }}">All projects</a>
+    <h1>{{ page.title }}</h1>
+    <p class="lead">{{ page.summary }}</p>
+
+    <dl class="titleblock" aria-label="Project facts">
+      <div><dt>Context</dt><dd>{{ page.context }}</dd></div>
+      <div><dt>Dates</dt><dd>{{ page.dates }}</dd></div>
+      <div><dt>Team</dt><dd>{{ page.team }}</dd></div>
+      <div class="titleblock__wide"><dt>My role</dt><dd>{{ page.role }}</dd></div>
+      {%- if page.result %}
+      <div class="titleblock__wide titleblock__result"><dt>Result</dt><dd>{{ page.result }}</dd></div>
+      {%- endif %}
+      <div class="titleblock__wide"><dt>Signal chain</dt><dd>
+        <ul class="stages">
+          {%- for s in site.data.stages %}
+          <li{% if page.stages contains s.id %} class="is-on"{% endif %}>{{ s.name }}</li>
+          {%- endfor %}
+        </ul>
+      </dd></div>
+    </dl>
+  </header>
+
+  {%- if page.cover %}
+  <figure class="wrap wrap--wide project__hero">
+    <img src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | escape }}">
+  </figure>
+  {%- endif %}
+
+  <div class="wrap prose">
+    {{ content }}
+  </div>
+
+  {%- if page.gallery %}
+  <section class="wrap wrap--wide gallery" aria-labelledby="gallery-h">
+    <h2 id="gallery-h">Build photos</h2>
+    <div class="gallery__grid">
+      {%- for img in page.gallery %}
+      <figure>
+        <a href="{{ img.src | relative_url }}"><img src="{{ img.src | relative_url }}" alt="{{ img.alt | escape }}" loading="lazy"></a>
+        {%- if img.caption %}<figcaption>{{ img.caption }}</figcaption>{% endif %}
+      </figure>
+      {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
+
+  <nav class="wrap pager" aria-label="More projects">
+    {%- for p in projects %}
+      {%- if p.url == page.url %}
+        {%- assign prev_i = forloop.index0 | minus: 1 %}
+        {%- assign next_i = forloop.index0 | plus: 1 %}
+      {%- endif %}
+    {%- endfor %}
+    {%- if prev_i >= 0 %}{% assign prev = projects[prev_i] %}
+    <a class="pager__prev" href="{{ prev.url | relative_url }}"><span>Previous project</span>{{ prev.title }}</a>
+    {%- endif %}
+    {%- if next_i < projects.size %}{% assign next = projects[next_i] %}
+    <a class="pager__next" href="{{ next.url | relative_url }}"><span>Next project</span>{{ next.title }}</a>
+    {%- endif %}
+  </nav>
+</article>

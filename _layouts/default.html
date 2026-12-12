@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.title and page.url != "/" %}
+  <title>{{ page.title }} | {{ site.title }}</title>
+  {%- else %}
+  <title>{{ site.title }}, engineering portfolio</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.summary | default: site.description | strip_newlines | escape }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.summary | default: site.description | strip_newlines | escape }}">
+  {%- if page.cover %}
+  <meta property="og:image" content="{{ page.cover | absolute_url }}">
+  {%- endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <a class="masthead__name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      <nav aria-label="Main">
+        <a href="{{ '/#projects' | relative_url }}">Projects</a>
+        <a href="{{ '/about/' | relative_url }}">About</a>
+        <a href="{{ site.resume | relative_url }}">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p>{{ site.title }}, {{ site.tagline }}</p>
+      <p class="footer__links">
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        {%- if site.linkedin %}<a href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
+        {%- if site.github %}<a href="{{ site.github }}">GitHub</a>{% endif %}
+      </p>
+    </div>
+  </footer>
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
+</body>
+</html>
