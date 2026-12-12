@@ -29,6 +29,8 @@ kramdown:
 
 exclude:
   - docs          # planning notes; not published
+  - CLAUDE.md     # Claude Code session context; not published
+  - .claude
   - README.md
   - LICENSE
   - Gemfile

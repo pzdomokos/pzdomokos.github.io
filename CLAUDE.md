@@ -1,0 +1,71 @@
+# CLAUDE.md
+
+Context for Claude Code sessions in this repo. Not published (excluded in `_config.yml`).
+
+## What this is
+
+Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcoming internship interview (Data & Control Systems Engineer Intern; posting and prep material live outside this repo in `../Interviews/`). Peter is a University of Florida engineering student (major/year still to confirm). The site's job: show in 30 seconds that he builds real sensor / DAQ / control hardware, and give him an outline for the interview's project deep-dive.
+
+- Full plan and phase checklist: `docs/PLAN.md`. Update its checkboxes as phases finish.
+- How to add a project, photo rules, questions for Peter: `docs/CONTENT-GUIDE.md`.
+- Repeatable workflow: `/add-project` (`.claude/commands/add-project.md`).
+
+## Status (update this section at the end of each session)
+
+- 2026-12-12: Scaffold built, verified in Chrome, pushed to `main` and live. All content is placeholder.
+- Waiting on Peter: confirmed name / major / year, real email + LinkedIn, résumé PDF (`assets/Peter-Domokos-Resume.pdf`), and per-project photos + notes.
+- The live site is public with placeholder text. Do not suggest sharing the link until real content is in.
+
+## Stack and structure
+
+Jekyll, built by GitHub Pages from `main` / root (not `/docs`). No theme, no plugins beyond the Pages defaults.
+
+| Path | Role |
+|---|---|
+| `_config.yml` | Site name, contact links (TODO markers), `projects` collection, `exclude` list |
+| `_data/stages.yml` | Signal-chain stages: sense, condition, acquire, control, actuate |
+| `_layouts/default.html` | Shell: masthead, footer, Google Fonts (Archivo), CSS/JS |
+| `_layouts/project.html` | Project page: title block, hero, body, gallery, prev/next |
+| `_projects/NN-slug.md` | One file per project; `order` sets home-page position |
+| `index.html` | Hero, signal-chain filter, project list |
+| `about.md` | Bio and skills (placeholder) |
+| `assets/css/site.css` | All styling |
+| `assets/js/site.js` | Stage filter only; page works without JS |
+| `assets/img/projects/<slug>/` | Processed photos per project |
+| `docs/` | Planning notes; excluded from the build |
+
+## Design decisions (keep consistent)
+
+- **One bold element:** the home-page signal chain (stages as buttons that filter projects). Project pages echo it in the title block's "Signal chain" row.
+- **Title block:** project facts styled like an engineering drawing's corner block.
+- **Palette:** paper `#F3F5F6`, panel `#FFFFFF`, ink `#1B2433`, graphite `#5A6470`, rule `#C9D1D8`, signal yellow `#F2B705` (fills and underlines only, never text).
+- **Type:** Archivo only. Headings `wdth` 118–125, body `wdth` 100.
+- Avoid: all-caps labels, monospace labels, middle-dot separators, arrows on links, card hover animations, numbered markers on non-sequences.
+- Copy is plain, active, first person for Peter. Every claim must be something Peter can explain in an interview; never invent project facts.
+
+## Content rules
+
+- Never fabricate project details, numbers, or skills. Unknowns stay as `[bracketed]` placeholders or become questions for Peter.
+- Photos: long edge ~1600 px, covers 4:3 (1200×900), under ~400 KB, **EXIF stripped** (GPS). Every image has alt text; gallery captions say what to notice.
+- Check photos for teammates' faces, confidential/sponsor hardware.
+- Order projects by relevance to the role (sensors, DAQ, controls, wiring first). 3–5 strong projects.
+
+## Build and verify
+
+No Ruby on this machine; Docker works. Build with the same Jekyll as Pages (3.10):
+
+```
+MSYS_NO_PATHCONV=1 docker run --rm -v "D:/ZTG/Petyus/pzdomokos.github.io:/srv/jekyll" -w /srv/jekyll ruby:3.3 \
+  bash -c "gem install -N github-pages webrick >/dev/null 2>&1 && jekyll build -d /tmp/site && cp -r /tmp/site /srv/jekyll/_site"
+cd _site && python -m http.server 4000    # then open http://localhost:4000
+```
+
+Delete `_site/` afterwards (gitignored anyway). Check home page, the stage filter, one project page, and a narrow viewport.
+
+## Gotchas
+
+- Anything not excluded in `_config.yml` gets published, including Markdown without front matter (copied as a static file). Add new notes files to `exclude` or put them in `docs/`.
+- The `github-pages` gem adds an unused `assets/css/style.css` from its default theme; harmless.
+- Liquid works inside `_projects/*.md` bodies (e.g. `{{ '/assets/...' | relative_url }}`).
+- `gh` CLI is not authenticated on this machine; check deploys with `curl https://pzdomokos.github.io/`.
+- Commit messages end with the Co-Authored-By line; push to `main` deploys.

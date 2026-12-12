@@ -46,10 +46,11 @@ Not published (the `docs/` folder is excluded from the site build).
 
 ## Preview locally
 
-With Docker:
+With Docker, using the same Jekyll version as GitHub Pages (from the repo folder, in Git Bash):
 
 ```
-docker run --rm -it -p 4000:4000 -v "${PWD}:/srv/jekyll" jekyll/jekyll:4 jekyll serve
+MSYS_NO_PATHCONV=1 docker run --rm -it -p 4000:4000 -v "$(pwd -W):/srv/jekyll" -w /srv/jekyll ruby:3.3 \
+  bash -c "gem install -N github-pages webrick && jekyll serve --host 0.0.0.0"
 ```
 
-Then open http://localhost:4000.
+Then open http://localhost:4000. The first run takes a few minutes while the gems install.
