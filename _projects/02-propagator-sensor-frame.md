@@ -9,11 +9,15 @@ role: "Designed, iterated, and built the sensor frame and LiDAR mount; agreed mo
 result: "5 CAD-driven prototype iterations, 66% more sensor mounting capacity, and unobstructed 360° sensing."
 stages: [sense]
 skills: ["Fusion 360", "80/20 aluminum framing", "Velodyne Puck LiDAR", "Sensor integration", "Prototyping"]
-cover: /assets/img/projects/propagator-sensor-frame/diagram.svg
-cover_alt: "Block diagram: Velodyne Puck LiDAR, then a custom LiDAR mount, then the 80/20 aluminum sensor-array frame, then the vehicle hull and electronics."
+cover: /assets/img/projects/propagator-sensor-frame/cover.jpg
+cover_alt: "A Velodyne Puck LiDAR seated in an orange 3D-printed mount on top of a box frame of silver 80/20 aluminum extrusion, bolted to the vehicle's hull, with a GNSS antenna behind it."
+gallery:
+  - src: /assets/img/projects/propagator-sensor-frame/01.jpg
+    alt: "The 80/20 aluminum frame seen from above: the LiDAR mount bolts across the top rails, and orange printed clamps lower in the frame hold a clear cylindrical enclosure with a cable connector on its end cap."
+    caption: "The frame in April 2026. The LiDAR sits at the top of the frame, and the lower rails carry more mounting points."
 ---
 
-<!-- Peter: check every sentence. Replace each [bracketed] question with your own answer, or delete it. A photo of the frame on the boat and a screenshot of the CAD model would help a lot here. -->
+<!-- Peter: check every sentence. Replace each [bracketed] question with your own answer, or delete it. Confirm the April 2026 photo shows your frame, and which of the 5 iterations it is. What is in the clear tube held by the orange clamps lower in the frame? A CAD screenshot would also help. -->
 
 ## The problem
 

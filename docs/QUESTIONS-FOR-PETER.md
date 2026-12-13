@@ -18,12 +18,13 @@ Not published. The site now has real content, drafted from your two résumés (`
 - Which potting compound? How did you test that it was waterproof?
 - What sends the light its colour or pattern? Supply voltage?
 - One debugging story: symptom, cause, fix.
+- The September 2026 photo (tower lit red, seen from below, no potted end cap visible): is that the old version? A before-and-after pair would make a strong story.
 
 **Propagator sensor frame and LiDAR mount**
 - Which sensors are on the frame besides the LiDAR?
 - Why 80/20? What changed across the 5 iterations?
 - How was "66% more mounting capacity" measured?
-- Photos: the frame on the boat, and a CAD screenshot.
+- The April 2026 photo (LiDAR on the 80/20 frame) is now the cover. Is it your frame, and which iteration? What is the clear tube in the orange clamps lower in the frame? A CAD screenshot would still help.
 
 **Arduino fire detector**
 - Solo or team? Which sensor and which Arduino? Analog or digital?

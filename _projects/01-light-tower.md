@@ -21,6 +21,9 @@ gallery:
   - src: /assets/img/projects/light-tower/03.jpg
     alt: "Close-up of the bottom of the tube: an orange clamp with a bolt and nut holds the tube, and red, black, blue, and yellow wires exit through the potted end cap."
     caption: "The clamp and the potted cable exits in the end cap."
+  - src: /assets/img/projects/light-tower/04.jpg
+    alt: "Looking up at the end of the clear tube on the mast, lit red from inside, with the orange clamp around it and cables running out of the bottom."
+    caption: "The tower lit up on the mast in September 2026, seen from below. [Is this the old version, before the redesign? If so, say what changed.]"
 ---
 
 <!-- Peter: check every sentence. Replace each [bracketed] question with your own answer, or delete it. -->
