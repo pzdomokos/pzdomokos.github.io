@@ -1,6 +1,6 @@
 # Questions for Peter (round 2, 2026-12-13)
 
-Not published. The site now has real content, drafted from your two résumés (`docs/raw/`) and three light-tower photos. Every page still has `[bracketed]` questions. Answering them is also rehearsal for the deep-dive in the Relativity interview.
+Not published. The site now has real content, drafted from your two résumés, five photos, and `project-notes.txt` (all in `docs/raw/`). Every page still has `[bracketed]` questions. Answering them is also rehearsal for the deep-dive in the Relativity interview.
 
 ## Fix before the interview
 
@@ -11,27 +11,28 @@ Not published. The site now has real content, drafted from your two résumés (`
 
 ## Per project (most useful first)
 
-**Light tower sled** (the lead project; it has photos)
-- What failed in the old sled: leaks, heat softening, or both?
-- Which filaments (from → to)? How did you measure the "25% more heat resistance"?
-- What does "reduced microcontroller power output" mean exactly: LED brightness, duty cycle, clock speed?
-- Which potting compound? How did you test that it was waterproof?
-- What sends the light its colour or pattern? Supply voltage?
-- One debugging story: symptom, cause, fix.
-- The September 2026 photo (tower lit red, seen from below, no potted end cap visible): is that the old version? A before-and-after pair would make a strong story.
+**Light tower** (the lead project; it has photos). Answered by `project-notes.txt`: purpose (colour sequence to the drone), Jetson → Pico, PETG → ABS, heat-caused mounting failures, bottom wiring, epoxy penetrator.
+- What did the mounting failure look like: did the sled warp, or did the matrix come loose?
+- What does "reduced microcontroller power output" mean exactly: LED brightness, duty cycle?
+- How does the Jetson talk to the Pico: USB or serial? How is it powered?
+- Which off-the-shelf parts went into the epoxy penetrator, and why not a ready-made one?
+- Why route the wiring out of the bottom?
+- How did you test that it stayed dry, and how did you measure the 25%? Did the drone read the colours correctly?
+- The September 2026 photo (tower lit red, seen from below): is that before the wiring rework?
 
-**Propagator sensor frame and LiDAR mount**
-- Which sensors are on the frame besides the LiDAR?
-- Why 80/20? What changed across the 5 iterations?
+**Propagator sensor array.** Answered: what it holds (LiDAR, dual fisheye cameras, modem transducer), that you cut and assembled it, and what the cameras and modem connect to.
+- Your notes say "two small Dell cameras". Is that the brand, or a transcription slip? The site says "small USB cameras" until you confirm.
+- Is the clear tube in the orange clamps (April 2026 photo) the dual camera housing?
+- Why 80/20? What changed across the 5 iterations? Which iteration is in the photo?
 - How was "66% more mounting capacity" measured?
-- The April 2026 photo (LiDAR on the 80/20 frame) is now the cover. Is it your frame, and which iteration? What is the clear tube in the orange clamps lower in the frame? A CAD screenshot would still help.
+- Why two fisheye cameras, front and back?
 
 **Arduino fire detector**
 - Solo or team? Which sensor and which Arduino? Analog or digital?
 - Why that threshold? How often did you read the sensor? How did you check the readings?
 
 **Acoustic modem housing**
-- What is the modem for? How is it sealed (O-rings, potting, coating)? Material? Cable exits?
+- How is it sealed (O-rings, potting, coating)? Material? Cable exits?
 - Test depth, and one leak or failure story.
 - Photos of the housing, open and closed.
 

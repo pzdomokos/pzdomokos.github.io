@@ -1,18 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Propagator: sensor mounting chain: Velodyne Puck LiDAR, then Custom LiDAR mount, then 80/20 aluminum sensor-array frame, then Vehicle hull and electronics">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Propagator sensor array: a Velodyne Puck LiDAR on top, dual fisheye cameras front and back, and an acoustic modem transducer below the waterline, all mounted on an 80/20 aluminum frame on the hull. LiDAR and cameras send data to the Jetson; the transducer links the boat to the submarine.">
   <style>
     .bg{fill:#F3F5F6}
     .b{fill:#fff;stroke:#1B2433;stroke-width:2}
-    .t{font:600 26px Archivo,Arial,sans-serif;fill:#1B2433;text-anchor:middle}
-    .s{font:20px Archivo,Arial,sans-serif;fill:#5A6470;text-anchor:middle}
+    .t{font:600 22px Archivo,Arial,sans-serif;fill:#1B2433;text-anchor:middle}
+    .s{font:19px Archivo,Arial,sans-serif;fill:#5A6470;text-anchor:middle}
     .w{stroke:#1B2433;stroke-width:2;fill:none;marker-end:url(#a)}
   </style>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2433"/></marker></defs>
   <rect class="bg" width="800" height="600"/>
-  <rect class="b" x="100" y="40" width="600" height="100"/><text class="t" x="400" y="83">Velodyne Puck LiDAR</text><text class="s" x="400" y="115">needs a clear 360° field of view</text>
-  <path class="w" d="M400 140V176"/>
-  <rect class="b" x="100" y="180" width="600" height="100"/><text class="t" x="400" y="223">Custom LiDAR mount</text><text class="s" x="400" y="255">5 CAD-driven prototype iterations</text>
-  <path class="w" d="M400 280V316"/>
-  <rect class="b" x="100" y="320" width="600" height="100"/><text class="t" x="400" y="363">80/20 aluminum sensor-array frame</text><text class="s" x="400" y="395">mounting points for the sensor suite</text>
-  <path class="w" d="M400 420V456"/>
-  <rect class="b" x="100" y="460" width="600" height="100"/><text class="t" x="400" y="503">Vehicle hull and electronics</text><text class="s" x="400" y="535">cable runs agreed with the electrical team</text>
+  <rect class="b" x="20" y="30" width="240" height="110"/><text class="t" x="140" y="78">Velodyne LiDAR</text><text class="s" x="140" y="106">on top: 360° view</text>
+  <rect class="b" x="280" y="30" width="240" height="110"/><text class="t" x="400" y="78">Fisheye cameras</text><text class="s" x="400" y="106">two: front and back</text>
+  <rect class="b" x="540" y="30" width="240" height="110"/><text class="t" x="660" y="78">Modem transducer</text><text class="s" x="660" y="106">below the waterline</text>
+  <path class="w" d="M140 140V226"/>
+  <path class="w" d="M400 140V226"/>
+  <path class="w" d="M660 140V226"/>
+  <rect class="b" x="80" y="230" width="640" height="110"/><text class="t" x="400" y="278">80/20 aluminum sensor array</text><text class="s" x="400" y="306">designed in Fusion 360, cut and assembled by me</text>
+  <path class="w" d="M400 340V396"/>
+  <rect class="b" x="200" y="400" width="400" height="90"/><text class="t" x="400" y="438">Propagator hull</text><text class="s" x="400" y="466">the lab&#x27;s autonomous boat</text>
+  <text class="s" x="400" y="540">LiDAR and cameras send data to the Jetson.</text>
+  <text class="s" x="400" y="568">The transducer links the boat to the submarine.</text>
 </svg>

@@ -17,7 +17,7 @@ cover_alt: "Block diagram: acoustic modem PCB, then a waterproof printed housing
 
 ## The problem
 
-Subjugator is the lab's autonomous underwater vehicle for RoboSub. Radio does not work underwater, so it communicates through an acoustic modem [confirm: is this what the modem is for?]. The modem's PCB has to stay completely dry, and its transducer has to sit in the water in a fixed position.
+Subjugator is the lab's autonomous underwater vehicle for RoboSub. Radio does not travel through water, so the submarine and Propagator, the team's surface boat, communicate through acoustic modems. The boat's transducer hangs below the waterline from the [sensor array]({{ '/projects/02-propagator-sensor-frame/' | relative_url }}) I built. On Subjugator, the modem's PCB has to stay completely dry, and its transducer has to sit in the water in a fixed position.
 
 "Done" meant a housing that did not leak during mission testing and a mount that held the transducer steady.
 
