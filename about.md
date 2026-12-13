@@ -6,39 +6,34 @@ permalink: /about/
 
 # About Peter
 
-<!-- TODO: replace with Peter's own words. Three short paragraphs: what he studies,
-     what kind of hardware he likes building, and what he wants to learn next. -->
+<!-- Peter: drafted from your résumé. Rewrite it in your own words; you need to be able to say every line out loud. -->
 
-[Placeholder. One paragraph on what Peter studies at the University of Florida and where he is in the degree.]
+I'm studying for a Bachelor of Science in Mechanical Engineering at the University of Florida's Herbert Wertheim College of Engineering, graduating in May 2028 (GPA 3.7).
 
-[Placeholder. One paragraph on the hands-on work he enjoys: wiring, measurement, getting data off a real system, finding out why a reading is wrong.]
+Since January 2026 I've been on the mechanical team at UF's Machine Intelligence Lab, which competes in RobotX and RoboSub. I lead sensor integration for more than five sensors across the lab's autonomous surface and underwater vehicles, including dual 360° cameras, a Velodyne Puck LiDAR, and acoustic transducers. Most of my work sits where the mechanical and electrical teams meet: mounts, waterproof housings, cable potting, and agreeing where each wire and sensor goes. The competition timeline is about four months, so everything is validated on the bench and then in the water.
 
-[Placeholder. One paragraph on what he wants to learn next, for example PLCs, industrial DAQ, or test-stand controls.]
+[What do you want to learn next? For example: how a DAQ system turns a sensor's signal into data, PLC-based control, or building test-stand hardware.]
 
 ## Skills
 
-Only list what Peter can explain in an interview. Delete this sentence and any line that does not apply.
+Programming and electronics
+: Python, MATLAB, Arduino, sensor integration
 
-Electrical
-: [Circuit analysis, soldering, wiring harnesses, bench instruments (oscilloscope, DMM, supply)]
+CAD and design
+: SolidWorks, Fusion 360, Siemens NX, AutoCAD, Revit, GD&T
 
-Instrumentation
-: [Sensors used: thermocouples, pressure transducers, load cells, accelerometers…]
+Fabrication
+: CNC machining, 3D printing, laser cutting, cable potting
 
-Data and control
-: [Microcontrollers, DAQ hardware, PLC exposure, sampling and logging]
+Coursework
+: Thermodynamics, Statics, Materials, Computer Aided Graphics & Design, Programming for Engineers (MATLAB), Differential Equations
 
-Communication
-: [I²C, SPI, UART, CAN, Modbus, Ethernet: only the ones actually used]
+## Leadership
 
-Software
-: [Python, MATLAB, C/C++, LabVIEW…]
-
-Tools
-: [KiCad / Altium, AutoCAD Electrical, CAD, Git…]
+As a member of the Freshmen Leadership Council (August 2024 to May 2025), I directed a campus-wide multicultural festival over a four-to-five-month project cycle. I led a team of 11 organizers, recruited and managed more than 20 cultural organizations, and ran the schedule and a budget of over $500. Attendance grew 67% year over year, from about 300 to more than 500 people.
 
 ## Contact
 
-Email [{{ site.email }}](mailto:{{ site.email }}) or [download the résumé]({{ site.resume | relative_url }}).
+Email [{{ site.email }}](mailto:{{ site.email }}), find me on [LinkedIn]({{ site.linkedin }}), or [download my résumé]({{ site.resume | relative_url }}).
 
 </div>

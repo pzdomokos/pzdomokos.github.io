@@ -4,7 +4,7 @@ Not published (the `docs/` folder is excluded from the site build).
 
 ## Add a project
 
-1. Copy a file in `_projects/`, e.g. `01-placeholder-instrumentation.md`, and rename it `NN-short-name.md`. The file name becomes the URL: `/projects/NN-short-name/`.
+1. Copy a file in `_projects/`, e.g. `03-fire-detector.md`, and rename it `NN-short-name.md`. The file name becomes the URL: `/projects/NN-short-name/`.
 2. Put photos in `assets/img/projects/short-name/` (`cover.jpg`, `01.jpg`, `02.jpg`…).
 3. Fill in the front matter between the `---` lines:
 
@@ -24,7 +24,7 @@ Not published (the `docs/` folder is excluded from the site build).
 | `gallery` | List of `src`, `alt`, `caption` |
 
 4. Write the body under the headings. Keep each section short; the interviewer will ask for more.
-5. Delete the placeholder files once there are real projects.
+5. No photos yet? Use the project's `diagram.svg` (4:3) as the cover until there are.
 
 ## Photo prep
 

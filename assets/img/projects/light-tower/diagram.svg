@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Light tower: power and signal path: Vehicle wiring harness, then Potted cable penetrator, then Raspberry Pi Pico, then NeoPixel LED panel">
+  <style>
+    .bg{fill:#F3F5F6}
+    .b{fill:#fff;stroke:#1B2433;stroke-width:2}
+    .t{font:600 26px Archivo,Arial,sans-serif;fill:#1B2433;text-anchor:middle}
+    .s{font:20px Archivo,Arial,sans-serif;fill:#5A6470;text-anchor:middle}
+    .w{stroke:#1B2433;stroke-width:2;fill:none;marker-end:url(#a)}
+  </style>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2433"/></marker></defs>
+  <rect class="bg" width="800" height="600"/>
+  <rect class="b" x="100" y="40" width="600" height="100"/><text class="t" x="400" y="83">Vehicle wiring harness</text><text class="s" x="400" y="115">[supply voltage and signal source?]</text>
+  <path class="w" d="M400 140V176"/>
+  <rect class="b" x="100" y="180" width="600" height="100"/><text class="t" x="400" y="223">Potted cable penetrator</text><text class="s" x="400" y="255">sealed exit through the end cap</text>
+  <path class="w" d="M400 280V316"/>
+  <rect class="b" x="100" y="320" width="600" height="100"/><text class="t" x="400" y="363">Raspberry Pi Pico</text><text class="s" x="400" y="395">on the printed sled, with a thermal gap</text>
+  <path class="w" d="M400 420V456"/>
+  <rect class="b" x="100" y="460" width="600" height="100"/><text class="t" x="400" y="503">NeoPixel LED panel</text><text class="s" x="400" y="535">addressable RGB status light</text>
+</svg>

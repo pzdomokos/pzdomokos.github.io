@@ -2,7 +2,7 @@
 
 Working notes for pzdomokos.github.io. This folder is excluded from the Jekyll build (`exclude: docs` in `_config.yml`), so nothing here is published.
 
-**Target:** Relativity Space, Data & Control Systems Engineer Intern (see `../Interviews/job-posting.md`).
+**Target:** Relativity Space, Data & Control Systems Engineer Intern (see `../Interviews/Relativity/job-posting.md`); site is for the second-round interview.
 
 ## 1. Goal
 
@@ -71,8 +71,8 @@ Site-wide: résumé PDF, email, LinkedIn, confirmed name / major / year, optiona
 ## 7. Phases
 
 - [x] **1. Scaffold.** Jekyll, layouts, CSS, placeholder projects.
-- [ ] **2. Content intake (Peter).** One questionnaire per project, photos in a folder.
-- [ ] **3. Write and process.** Fill the template, process photos, draw block diagrams as SVG.
+- [~] **2. Content intake (Peter).** Résumés + light-tower photos received (`docs/raw/`); open questions in `docs/QUESTIONS-FOR-PETER.md`.
+- [~] **3. Write and process.** First drafts of 5 projects, About, diagrams done; gaps bracketed. Fill the template, process photos, draw block diagrams as SVG.
 - [ ] **4. Review (Peter).** Everything in his own words; he must be able to explain every sentence.
 - [ ] **5. Polish.** Mobile check, links, page speed, social preview image. Put the URL on the résumé.
 - [ ] **6. Interview tie-in.** Rehearse the deep-dive using the project page as the outline.

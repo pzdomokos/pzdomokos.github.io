@@ -4,7 +4,7 @@ Context for Claude Code sessions in this repo. Not published (excluded in `_conf
 
 ## What this is
 
-Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcoming internship interview (Data & Control Systems Engineer Intern; posting and prep material live outside this repo in `../Interviews/`). Peter is a University of Florida engineering student (major/year still to confirm). The site's job: show in 30 seconds that he builds real sensor / DAQ / control hardware, and give him an outline for the interview's project deep-dive.
+Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcoming internship interview (Data & Control Systems Engineer Intern; posting and prep material live outside this repo in `../Interviews/`). Peter is a University of Florida mechanical engineering student (BS May 2028) on the Machine Intelligence Lab's RobotX/RoboSub mechanical team. Target: Relativity Space second-round interview (`../Interviews/Relativity/`). The site's job: show in 30 seconds that he builds real sensor / DAQ / control hardware, and give him an outline for the interview's project deep-dive.
 
 - Full plan and phase checklist: `docs/PLAN.md`. Update its checkboxes as phases finish.
 - How to add a project, photo rules, questions for Peter: `docs/CONTENT-GUIDE.md`.
@@ -12,9 +12,10 @@ Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcom
 
 ## Status (update this section at the end of each session)
 
-- 2026-12-12: Scaffold built, verified in Chrome, pushed to `main` and live. All content is placeholder.
-- Waiting on Peter: confirmed name / major / year, real email + LinkedIn, résumé PDF (`assets/Peter-Domokos-Resume.pdf`), and per-project photos + notes.
-- The live site is public with placeholder text. Do not suggest sharing the link until real content is in.
+- 2026-12-12: Scaffold built, verified in Chrome, pushed to `main` and live. All content was placeholder.
+- 2026-12-13: Real content drafted from Peter's résumés and photos in `docs/raw/` (gitignored: raw photos carry GPS). Five projects: light tower sled (only one with photos), Propagator sensor frame, fire detector, acoustic modem housing, toothpick dispenser. Photo-less projects use a 4:3 block-diagram SVG as cover. Committed locally, **not pushed**.
+- Waiting on Peter: answers in `docs/QUESTIONS-FOR-PETER.md` (fill the `[bracketed]` gaps on every page, resolve the 30 °C vs 45 °C résumé conflict, OK the phone number in the public résumé PDF), and more photos.
+- Push only after Peter has reviewed the wording; brackets are visible on the live site.
 
 ## Stack and structure
 

@@ -1,13 +1,14 @@
-# Site settings. Edit the values marked TODO.
-title: Peter Domokos            # TODO: confirm full name
-tagline: Electrical engineering student, University of Florida   # TODO: confirm major / year
+# Site settings.
+title: Peter Z. Domokos
+tagline: Mechanical engineering student, University of Florida, class of 2028
 description: >-
-  Peter Domokos builds instrumentation, data acquisition, and control hardware.
+  Peter Z. Domokos is a mechanical engineering student at the University of Florida
+  who integrates sensors into waterproof hardware for autonomous robots.
   Project write-ups with photos, block diagrams, and lessons learned.
-email: peter@example.com        # TODO: real address
-linkedin: https://www.linkedin.com/in/your-handle   # TODO, or delete the line
+email: peter.z.domokos@gmail.com
+linkedin: https://www.linkedin.com/in/peter-domokos
 github: https://github.com/pzdomokos
-resume: /assets/Peter-Domokos-Resume.pdf            # TODO: add the PDF at this path
+resume: /assets/Peter-Domokos-Resume.pdf
 
 url: https://pzdomokos.github.io
 baseurl: ""

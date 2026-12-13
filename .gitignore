@@ -4,3 +4,6 @@ _site/
 .sass-cache/
 vendor/
 Gemfile.lock
+
+# Raw intake from Peter (original photos carry GPS EXIF); never commit
+docs/raw/
