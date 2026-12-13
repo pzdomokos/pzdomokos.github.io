@@ -14,7 +14,8 @@ Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcom
 
 - 2026-12-12: Scaffold built, verified in Chrome, pushed to `main` and live. All content was placeholder.
 - 2026-12-13: Real content drafted from Peter's résumés and photos in `docs/raw/` (gitignored: raw photos carry GPS). Five projects: light tower sled (only one with photos), Propagator sensor frame, fire detector, acoustic modem housing, toothpick dispenser. Photo-less projects use a 4:3 block-diagram SVG as cover. Committed locally, **not pushed**.
-- Waiting on Peter: answers in `docs/QUESTIONS-FOR-PETER.md` (fill the `[bracketed]` gaps on every page, resolve the 30 °C vs 45 °C résumé conflict, OK the phone number in the public résumé PDF), and more photos.
+- Waiting on Peter: answers in `docs/QUESTIONS-FOR-PETER.md` (fill the `[bracketed]` gaps on every page, resolve the 30 °C vs 45 °C résumé conflict), and more photos.
+- The public résumé (`assets/Peter-Domokos-Resume.pdf`) has the phone number removed on purpose; keep it out of any replacement PDF.
 - Push only after Peter has reviewed the wording; brackets are visible on the live site.
 
 ## Stack and structure

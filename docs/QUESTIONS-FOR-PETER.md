@@ -6,7 +6,7 @@ Not published. The site now has real content, drafted from your two résumés (`
 
 1. **Fire detector threshold.** The résumé you sent Relativity ("DACs Relativity resume.pdf") says **30 °C**; the newer one (2026-12) says **45 °C**. The site uses 45 °C. Interviewers will have the old one, so know which is right and why.
 2. **Underwater testing.** The old résumé says 4+ months; the new one says 6+. The site uses 6+.
-3. **Phone number.** The résumé PDF published on the site (`assets/Peter-Domokos-Resume.pdf`, the 2026-12 version) shows your phone number. OK to make that public, or should the site get a copy without it?
+3. **Phone number.** Removed from the résumé PDF on the site (2026-12-13). The original with the number stays in `docs/raw/`. If you update the résumé, publish a copy without the phone number.
 4. Read every page and rewrite anything that doesn't sound like you. You must be able to explain every sentence.
 
 ## Per project (most useful first)
