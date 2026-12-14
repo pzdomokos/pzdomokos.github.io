@@ -78,7 +78,6 @@ a:hover { text-decoration-color: var(--ink); }
 .btn:hover { background: var(--panel); color: var(--ink); }
 .btn--quiet { background: transparent; color: var(--ink); }
 .btn--quiet:hover { background: var(--signal); }
-.linkbtn { font: inherit; background: none; border: 0; padding: 0; color: var(--ink); text-decoration: underline; text-decoration-color: var(--signal); text-decoration-thickness: 2px; text-underline-offset: 0.2em; cursor: pointer; }
 
 /* Hero */
 .hero { padding-block: clamp(3rem, 9vw, 6rem) 2rem; max-width: calc(var(--wide) + 2 * var(--gutter)); }
@@ -86,52 +85,12 @@ a:hover { text-decoration-color: var(--ink); }
 .hero__sub { max-width: 56ch; font-size: 1.1875rem; color: var(--graphite); }
 .hero__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.75rem; }
 
-/* Signal chain: the one bold element */
-.chain { padding-block: 2rem 3rem; }
-.chain__h { font-size: var(--t-h3); margin-bottom: 0.25rem; }
-.chain__hint { color: var(--graphite); font-size: var(--t-small); }
-.chain__list {
-  list-style: none; margin: 1.5rem 0 0; padding: 0;
-  display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
-  counter-reset: none;
-}
-.chain__node { position: relative; padding-right: 1.5rem; }
-/* The wire between stages */
-.chain__node:not(:last-child)::after {
-  content: ""; position: absolute; top: 2.1rem; left: calc(100% - 1.5rem); width: 1.5rem; height: 3px; background: var(--ink);
-}
-.chain__node button {
-  width: 100%; text-align: left; font: inherit; color: var(--ink); cursor: pointer;
-  background: var(--panel); border: 2px solid var(--ink); padding: 0.75rem 0.9rem;
-  display: flex; flex-direction: column; gap: 0.1rem; min-height: 4.2rem;
-}
-.chain__node button:hover { background: #FFF6D6; }
-.chain__node button[aria-pressed="true"] { background: var(--signal); }
-.chain__name { font-weight: 750; font-variation-settings: "wdth" 118; font-size: 1.125rem; }
-.chain__count { font-size: var(--t-small); color: var(--graphite); }
-.chain__node button[aria-pressed="true"] .chain__count { color: var(--ink); }
-.chain__detail { font-size: var(--t-small); color: var(--graphite); margin: 0.6rem 0 0; padding-right: 0.5rem; }
-
-@media (max-width: 760px) {
-  .chain__list { grid-template-columns: 1fr; gap: 1.25rem; }
-  .chain__node { padding-right: 0; display: grid; grid-template-columns: 10rem 1fr; gap: 1rem; align-items: center; }
-  .chain__node:not(:last-child)::after { top: 100%; left: 1.5rem; width: 3px; height: 1.25rem; }
-  .chain__detail { margin: 0; }
-}
-@media (max-width: 420px) {
-  .chain__node { grid-template-columns: 1fr; gap: 0.4rem; }
-  .chain__node:not(:last-child)::after { display: none; }
-}
-
 /* Project list */
 .projects { padding-top: 1rem; }
 .projects__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.5rem; padding-top: 2rem; border-top: 1px solid var(--rule); }
 .projects__head h2 { margin: 0; }
-.projects__status { margin: 0; color: var(--graphite); }
-.projects__status:empty { display: none; }
 .projects__list { list-style: none; margin: 2rem 0 0; padding: 0; display: grid; gap: 3rem; }
 .pcard { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2rem; align-items: start; }
-.pcard[hidden] { display: none; }
 .pcard__img img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; border: 1px solid var(--rule); }
 .pcard h3 { margin-bottom: 0.25rem; }
 .pcard h3 a { text-decoration: none; }

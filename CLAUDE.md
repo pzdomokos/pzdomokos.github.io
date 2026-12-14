@@ -30,16 +30,15 @@ Jekyll, built by GitHub Pages from `main` / root (not `/docs`). No theme, no plu
 | `_layouts/default.html` | Shell: masthead, footer, Google Fonts (Archivo), CSS/JS |
 | `_layouts/project.html` | Project page: title block, hero, body, gallery, prev/next |
 | `_projects/NN-slug.md` | One file per project; `order` sets home-page position |
-| `index.html` | Hero, signal-chain filter, project list |
+| `index.html` | Hero, project list |
 | `about.md` | Bio and skills (placeholder) |
 | `assets/css/site.css` | All styling |
-| `assets/js/site.js` | Stage filter only; page works without JS |
 | `assets/img/projects/<slug>/` | Processed photos per project |
 | `docs/` | Planning notes; excluded from the build |
 
 ## Design decisions (keep consistent)
 
-- **One bold element:** the home-page signal chain (stages as buttons that filter projects). Project pages echo it in the title block's "Signal chain" row.
+- **Signal chain:** shown only in each project page's title block ("Signal chain" row, stages from `_data/stages.yml`). The home-page signal-chain section and its filter were removed at the user's request on 2026-12-13; the site has no JavaScript.
 - **Title block:** project facts styled like an engineering drawing's corner block.
 - **Palette:** paper `#F3F5F6`, panel `#FFFFFF`, ink `#1B2433`, graphite `#5A6470`, rule `#C9D1D8`, signal yellow `#F2B705` (fills and underlines only, never text).
 - **Type:** Archivo only. Headings `wdth` 118–125, body `wdth` 100.
@@ -63,7 +62,7 @@ MSYS_NO_PATHCONV=1 docker run --rm -v "D:/ZTG/Petyus/pzdomokos.github.io:/srv/je
 cd _site && python -m http.server 4000    # then open http://localhost:4000
 ```
 
-Delete `_site/` afterwards (gitignored anyway). Check home page, the stage filter, one project page, and a narrow viewport.
+Delete `_site/` afterwards (gitignored anyway). Check home page, one project page, and a narrow viewport.
 
 ## Gotchas
 

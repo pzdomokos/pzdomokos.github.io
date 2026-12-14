@@ -11,32 +11,13 @@ layout: default
   </p>
 </section>
 
-<section class="wrap wrap--wide chain" aria-labelledby="chain-h">
-  <h2 id="chain-h" class="chain__h">Where each project sits in the signal chain</h2>
-  <p class="chain__hint" id="chain-hint">Select a stage to show only the projects that cover it.</p>
-  <ol class="chain__list">
-    {%- for s in site.data.stages %}
-    {%- assign n = site.projects | where_exp: "p", "p.stages contains s.id" | size %}
-    <li class="chain__node">
-      <button type="button" data-stage="{{ s.id }}" aria-pressed="false" aria-describedby="chain-hint">
-        <span class="chain__name">{{ s.name }}</span>
-        <span class="chain__count">{{ n }} project{% if n != 1 %}s{% endif %}</span>
-      </button>
-      <p class="chain__detail">{{ s.detail }}</p>
-    </li>
-    {%- endfor %}
-  </ol>
-</section>
-
 <section class="wrap wrap--wide projects" id="projects" aria-labelledby="projects-h">
   <div class="projects__head">
     <h2 id="projects-h">Projects</h2>
-    <p class="projects__status" aria-live="polite"></p>
-    <button type="button" class="linkbtn" data-stage-reset hidden>Show all projects</button>
   </div>
   <ul class="projects__list">
     {%- for p in projects %}
-    <li class="pcard" data-stages="{{ p.stages | join: ' ' }}">
+    <li class="pcard">
       <a class="pcard__img" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">
         <img src="{{ p.cover | relative_url }}" alt="" loading="lazy">
       </a>

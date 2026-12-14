@@ -16,15 +16,14 @@ Within 30 seconds, an interviewer should see that Peter builds real hardware: se
 
 ```
 _config.yml           site name, links, collection settings
-_data/stages.yml      the signal-chain stages shown on the home page
+_data/stages.yml      the signal-chain stages shown in project title blocks
 _layouts/default.html page shell (header, footer)
 _layouts/project.html project page template
 _projects/*.md        one file per project
 assets/css/site.css
-assets/js/site.js     signal-chain filter on the home page
 assets/img/projects/<slug>/   photos per project
 assets/Peter-Domokos-Resume.pdf
-index.html            home: hero, signal chain, project list
+index.html            home: hero, project list
 about.md              bio, skills, contact
 docs/                 this plan, the content guide (not published)
 ```
