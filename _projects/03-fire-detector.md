@@ -1,50 +1,51 @@
 ---
 title: Arduino forest fire detector
-order: 3
-summary: "I built and programmed the sensor subsystem of an Arduino early-warning device that sounds a buzzer and lights an LED when the temperature passes a threshold."
+order: 4
+summary: "In a team of five, I did the wiring and the threshold logic for a small Arduino device that watches the local temperature and raises an alarm when it passes 46 °C, as an early warning for forest fires."
 context: Engineering coursework project, University of Florida
 dates: Aug 2024 – Dec 2024
-team: "[Solo, or N people?]"
-role: "Wired the temperature sensor to the Arduino and wrote the threshold logic that triggers the alarms."
-result: "Alarm triggers at 45 °C, from sensor reading to LED and buzzer."
+team: Five students
+role: "Wired the temperature sensor, LEDs, and buzzer to the Arduino, and wrote the threshold logic that triggers the alarm."
+result: "Alarm triggers above 46 °C, from sensor reading to blinking outputs."
 stages: [sense, acquire, control, actuate]
-skills: ["Arduino", "Temperature sensor", "Embedded C/C++", "Threshold logic", "Wiring"]
-cover: /assets/img/projects/fire-detector/diagram.svg
-cover_alt: "Block diagram: temperature sensor, then Arduino, then threshold logic at 45 °C, then LED and buzzer."
+skills: ["Arduino", "Arduino code", "Temperature sensor", "Threshold logic", "Wiring"]
+cover: /assets/img/projects/fire-detector/cover.jpg
+cover_alt: "An Arduino with a prototyping shield and a small breadboard carrying a green LED, a red LED, and a buzzer, next to an open blue 3D-printed box with a 9 V battery inside."
+gallery:
+  - src: /assets/img/projects/fire-detector/01.jpg
+    alt: "Two photos side by side. Left: the Arduino from above, with a 9 V battery plugged in and jumper wires running to a green LED, a red LED, and a buzzer on the breadboard. Right: the same board in front of its open blue 3D-printed enclosure."
+    caption: "The finished circuit on its 9 V battery, and next to the box it goes into."
+  - src: /assets/img/projects/fire-detector/02.jpg
+    alt: "Flowchart: Start, then the decision 'Temperature greater than 46 °C?'. If true, pins 2 and 4 go high and pin 3 low, then pin 2 pulses 100 ms on and 100 ms off while pin 4 pulses 600 ms on and 200 ms off. If false, pins 2 and 4 go low, pin 3 goes high for 1 second, then low for 4 seconds. Both branches return to the temperature check."
+    caption: "The detector's logic as a flowchart. Above 46 °C two outputs pulse fast at different rates; below it, one output blinks once every five seconds."
 ---
-
-<!-- Peter: check every sentence. Replace each [bracketed] question with your own answer, or delete it. Your two résumés give different thresholds (30 °C and 45 °C); this page uses 45 °C. Use the right one here and on both résumés. -->
 
 ## The problem
 
-The goal was a small device that warns early when a fire starts nearby. My part was the sensor subsystem: measuring temperature and deciding when to raise the alarm.
+Forest fires are an ongoing problem both in Florida, around Gainesville, and in California. Our team of five wanted a safety and environmental project, so we chose a small device that could be placed throughout a forest, measure the temperature locally, and sound an alarm when it spikes.
 
-"Done" meant the device sounded the alarm every time the temperature passed the threshold, and stayed quiet below it.
+My part was the wiring and the threshold logic. "Done" meant the alarm went off whenever the temperature passed the threshold, and stayed quiet below it.
 
 ## System overview
 
-![Block diagram: temperature sensor, then Arduino, then threshold logic at 45 °C, then LED and buzzer]({{ '/assets/img/projects/fire-detector/diagram.svg' | relative_url }})
+![Block diagram: temperature sensor, then Arduino, then threshold logic at 46 °C, then LED and buzzer]({{ '/assets/img/projects/fire-detector/diagram.svg' | relative_url }})
 
-This project covers the whole signal chain in miniature: a sensor, an Arduino that reads it, logic that compares the reading with a threshold, and two outputs (an LED and a buzzer).
+This project covers the whole signal chain in miniature: a temperature sensor, an Arduino that reads it, logic that compares the reading with a threshold, and outputs that signal the result: a green LED, a red LED, and a buzzer. A 9 V battery powers it, and it sits in a 3D-printed box.
+
+## How the logic works
+
+The Arduino checks the temperature in a loop.
+
+- **Above 46 °C:** two outputs (pins 2 and 4) switch on and pulse at different rates: one 100 ms on and 100 ms off, the other 600 ms on and 200 ms off.
+- **At or below 46 °C:** those outputs stay off, and a third output (pin 3) blinks for 1 second every 5 seconds.
+
+After either branch, it checks the temperature again.
 
 ## Key decisions
 
-- **The sensor.** [Which temperature sensor (for example a TMP36, DHT11, or thermistor), and why? Analog or digital output?]
-- **The 45 °C threshold.** [Why that number? High enough to ignore a hot day, low enough to catch a fire early?]
-- **How often to read.** [How often did the code read the sensor, and why was that fast enough?]
-
-## What went wrong
-
-[Any wrong readings, false alarms, or wiring mistakes, and how you found them.]
-
-## How I checked the readings
-
-[Did you compare against a thermometer, or warm the sensor with your hand or a hair dryer and watch the serial monitor?]
+- **The 46 °C threshold.** I looked up the average high temperature in California and set the threshold above it.
+- **Wiring checked before assembly.** I laid out the wiring first and made sure it worked, then wrote the code, and only then put it together on the actual Arduino.
 
 ## Results
 
-The alarm triggers at 45 °C, lighting the LED and sounding the buzzer.
-
-## Next time
-
-[With two more weeks: add hysteresis so the alarm does not flicker around the threshold, add a smoke or gas sensor, or log readings to an SD card?]
+The finished device reads the temperature, and above 46 °C it switches from its slow idle blink to the alarm.

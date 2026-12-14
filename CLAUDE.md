@@ -14,9 +14,10 @@ Peter's engineering portfolio at https://pzdomokos.github.io, built for an upcom
 
 - 2026-12-12: Scaffold built, verified in Chrome, pushed to `main` and live. All content was placeholder.
 - 2026-12-13: Real content drafted from Peter's résumés and photos in `docs/raw/` (gitignored: raw photos carry GPS). Five projects: light tower sled (only one with photos), Propagator sensor frame, fire detector, acoustic modem housing, toothpick dispenser. Photo-less projects use a 4:3 block-diagram SVG as cover. Pushed and live on 2026-12-13 (user's call), with Peter's `[bracketed]` questions visible. Two more photos added: LiDAR frame (Propagator cover) and the lit light tower.
-- Waiting on Peter: answers in `docs/QUESTIONS-FOR-PETER.md` (fill the `[bracketed]` gaps on every page, resolve the 30 °C vs 45 °C résumé conflict), and more photos.
+- 2026-12-13 (later): Peter's second round of notes and photos applied. Acoustic modem page rewritten (off-the-shelf Blue Robotics tube; Peter designed the clamps and PCB sled, not a printed housing). Fire detector: team of five, threshold 46 °C (from Peter's flowchart; user confirmed), photos and flowchart added. User asked for **no placeholders on the site**: unknowns were dropped, and remaining gaps are listed in `docs/QUESTIONS-FOR-PETER.md`. The project layout hides the Team row when `team` is empty.
+- Waiting on Peter: answers in `docs/QUESTIONS-FOR-PETER.md`. Both résumés disagree with the site's 46 °C threshold (45 °C and 30 °C); fix the résumés.
 - The public résumé (`assets/Peter-Domokos-Resume.pdf`) has the phone number removed on purpose; keep it out of any replacement PDF.
-- Next: replace the brackets with Peter's answers and push again.
+- Next: add Peter's answers to the round-3 questions as new sentences or sections, then push again.
 
 ## Stack and structure
 
@@ -47,7 +48,7 @@ Jekyll, built by GitHub Pages from `main` / root (not `/docs`). No theme, no plu
 
 ## Content rules
 
-- Never fabricate project details, numbers, or skills. Unknowns stay as `[bracketed]` placeholders or become questions for Peter.
+- Never fabricate project details, numbers, or skills. No `[bracketed]` placeholders on the published site (user's rule since 2026-12-13): leave unknowns out and add them to `docs/QUESTIONS-FOR-PETER.md`, or ask the user.
 - Photos: long edge ~1600 px, covers 4:3 (1200×900), under ~400 KB, **EXIF stripped** (GPS). Every image has alt text; gallery captions say what to notice.
 - Check photos for teammates' faces, confidential/sponsor hardware.
 - Order projects by relevance to the role (sensors, DAQ, controls, wiring first). 3–5 strong projects.

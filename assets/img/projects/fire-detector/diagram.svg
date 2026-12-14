@@ -8,11 +8,11 @@
   </style>
   <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1B2433"/></marker></defs>
   <rect class="bg" width="800" height="600"/>
-  <rect class="b" x="100" y="40" width="600" height="100"/><text class="t" x="400" y="83">Temperature sensor</text><text class="s" x="400" y="115">[sensor model?]</text>
+  <rect class="b" x="100" y="40" width="600" height="100"/><text class="t" x="400" y="83">Temperature sensor</text><text class="s" x="400" y="115">senses the local temperature</text>
   <path class="w" d="M400 140V176"/>
-  <rect class="b" x="100" y="180" width="600" height="100"/><text class="t" x="400" y="223">Arduino</text><text class="s" x="400" y="255">reads the sensor [how often?]</text>
+  <rect class="b" x="100" y="180" width="600" height="100"/><text class="t" x="400" y="223">Arduino</text><text class="s" x="400" y="255">reads the sensor in a loop</text>
   <path class="w" d="M400 280V316"/>
-  <rect class="b" x="100" y="320" width="600" height="100"/><text class="t" x="400" y="363">Threshold logic</text><text class="s" x="400" y="395">alarm when temperature ≥ 45 °C</text>
+  <rect class="b" x="100" y="320" width="600" height="100"/><text class="t" x="400" y="363">Threshold logic</text><text class="s" x="400" y="395">alarm when temperature &gt; 46 °C</text>
   <path class="w" d="M400 420V456"/>
-  <rect class="b" x="100" y="460" width="600" height="100"/><text class="t" x="400" y="503">LED and buzzer</text><text class="s" x="400" y="535">visual and audible alarm</text>
+  <rect class="b" x="100" y="460" width="600" height="100"/><text class="t" x="400" y="503">LED and buzzer</text><text class="s" x="400" y="535">fast alarm pulses above, slow blink below</text>
 </svg>

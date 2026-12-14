@@ -71,8 +71,8 @@ Site-wide: résumé PDF, email, LinkedIn, confirmed name / major / year, optiona
 ## 7. Phases
 
 - [x] **1. Scaffold.** Jekyll, layouts, CSS, placeholder projects.
-- [~] **2. Content intake (Peter).** Résumés + light-tower photos received (`docs/raw/`); open questions in `docs/QUESTIONS-FOR-PETER.md`.
-- [~] **3. Write and process.** First drafts of 5 projects, About, diagrams done; gaps bracketed. Fill the template, process photos, draw block diagrams as SVG.
+- [~] **2. Content intake (Peter).** Résumés, notes for all four lab/coursework projects, and photos for every project except the toothpick dispenser received (`docs/raw/`); open questions in `docs/QUESTIONS-FOR-PETER.md`.
+- [~] **3. Write and process.** All 5 projects, About, and diagrams written from Peter's notes (2026-12-13). No `[bracketed]` placeholders left on the site: sections without facts were dropped, not guessed. Answers to the open questions go back in as new sections.
 - [ ] **4. Review (Peter).** Everything in his own words; he must be able to explain every sentence.
 - [ ] **5. Polish.** Mobile check, links, page speed, social preview image. Put the URL on the résumé.
 - [ ] **6. Interview tie-in.** Rehearse the deep-dive using the project page as the outline.

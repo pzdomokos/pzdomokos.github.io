@@ -11,7 +11,9 @@ layout: default
     <dl class="titleblock" aria-label="Project facts">
       <div><dt>Context</dt><dd>{{ page.context }}</dd></div>
       <div><dt>Dates</dt><dd>{{ page.dates }}</dd></div>
+      {%- if page.team %}
       <div><dt>Team</dt><dd>{{ page.team }}</dd></div>
+      {%- endif %}
       <div class="titleblock__wide"><dt>My role</dt><dd>{{ page.role }}</dd></div>
       {%- if page.result %}
       <div class="titleblock__wide titleblock__result"><dt>Result</dt><dd>{{ page.result }}</dd></div>

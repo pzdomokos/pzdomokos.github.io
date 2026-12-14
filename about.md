@@ -12,8 +12,6 @@ I'm studying for a Bachelor of Science in Mechanical Engineering at the Universi
 
 Since January 2026 I've been on the mechanical team at UF's Machine Intelligence Lab, which competes in RobotX and RoboSub. I lead sensor integration for more than five sensors across the lab's autonomous surface and underwater vehicles, including dual 360° cameras, a Velodyne Puck LiDAR, and acoustic transducers. Most of my work sits where the mechanical and electrical teams meet: mounts, waterproof housings, cable potting, and agreeing where each wire and sensor goes. The competition timeline is about four months, so everything is validated on the bench and then in the water.
 
-[What do you want to learn next? For example: how a DAQ system turns a sensor's signal into data, PLC-based control, or building test-stand hardware.]
-
 ## Skills
 
 Programming and electronics

@@ -1,50 +1,40 @@
 ---
 title: Acoustic modem housing for an underwater robot
-order: 4
-summary: "I designed a fully waterproof housing for an acoustic modem PCB, plus a transducer mount, for Subjugator, the lab's autonomous underwater vehicle."
+order: 3
+summary: "I mounted the acoustic modem on Subjugator, the lab's autonomous submarine: a printed clamping mechanism that holds a sealed Blue Robotics tube on the sub's frame, with the modem PCB on a sled inside. It links the sub to the boat through the water."
 context: Machine Intelligence Lab, RoboSub team
 dates: "2026"
 team: Mechanical team, working with the electrical team
-role: "Designed the housing and transducer mount in Fusion 360, printed them, and improved them through repeated underwater testing."
-result: "6+ months of underwater mission testing."
+role: "Designed and rapid-prototyped the clamping mechanism, mounted the housing on the back of the sub, and set up the PCB sled so the wiring runs down through an underwater connector."
+result: "Over 6 months of underwater mission testing, with a working acoustic link between the sub and the boat."
 stages: [sense]
-skills: ["Fusion 360", "3D printing", "Waterproof enclosure design", "Acoustic transducers"]
-cover: /assets/img/projects/acoustic-modem-housing/diagram.svg
-cover_alt: "Block diagram: acoustic modem PCB, then a waterproof printed housing, then a transducer mount, then the Subjugator underwater vehicle."
+skills: ["Fusion 360", "3D printing", "Rapid prototyping", "Blue Robotics enclosures", "O-ring seals", "Underwater connectors"]
+cover: /assets/img/projects/acoustic-modem-housing/cover.jpg
+cover_alt: "A clear acrylic tube held upright by two orange 3D-printed clamps, one near the top and one at the bottom, bolted to the carbon-fiber rods and blue aluminum frame of the submarine."
+gallery:
+  - src: /assets/img/projects/acoustic-modem-housing/01.jpg
+    alt: "The submarine on a workbench, with the clear housing tube held by orange printed clamps that wrap around the tube and grip the carbon-fiber rods of the frame. The tube's end caps are off."
+    caption: "The housing tube in my clamps on the sub's frame, with the end caps off. The top clamp hangs from the carbon-fiber rod, and a second clamp holds the bottom of the tube."
 ---
-
-<!-- Peter: check every sentence. Replace each [bracketed] question with your own answer, or delete it. Photos of the housing (open and closed) would help a lot. -->
 
 ## The problem
 
-Subjugator is the lab's autonomous underwater vehicle for RoboSub. Radio does not travel through water, so the submarine and Propagator, the team's surface boat, communicate through acoustic modems. The boat's transducer hangs below the waterline from the [sensor array]({{ '/projects/02-propagator-sensor-frame/' | relative_url }}) I built. On Subjugator, the modem's PCB has to stay completely dry, and its transducer has to sit in the water in a fixed position.
+Subjugator, the lab's submarine, and Propagator, the team's autonomous boat, have to talk to each other while the sub is under water. To do that, each vehicle carries an acoustic modem and a transducer. The boat's transducer hangs below the waterline from the [sensor array]({{ '/projects/02-propagator-sensor-frame/' | relative_url }}) I built.
 
-"Done" meant a housing that did not leak during mission testing and a mount that held the transducer steady.
+On the sub, the modem's PCB had to stay dry, be held firmly to the frame, and be wired back to the sub's computer box.
 
 ## System overview
 
-![Block diagram: acoustic modem PCB, then a waterproof printed housing, then a transducer mount, then the Subjugator underwater vehicle]({{ '/assets/img/projects/acoustic-modem-housing/diagram.svg' | relative_url }})
+![Block diagram: the Jetson on the sub, then an underwater connector, then the acoustic modem PCB on a sled inside a Blue Robotics tube, then the transducers carrying the signal through the water to the boat's Jetson]({{ '/assets/img/projects/acoustic-modem-housing/diagram.svg' | relative_url }})
 
-The PCB sits inside a 3D-printed housing that I designed in Fusion 360. The transducer mount fixes the transducer to the vehicle. [How do the cables get out of the housing: penetrators, potting, a connector?]
+The Jetson in the sub's computer box sends data to the acoustic modem PCB. The PCB processes the signal and drives the sub's transducer. The sound travels through the water to the transducer on the boat, and from there to the boat's Jetson. The result is a wireless data link under water, between the sub and the boat.
 
 ## Key decisions
 
-- **How to seal it.** [O-rings, potting, an epoxy coating on the print? Printed parts can be porous, so how did you make sure water could not seep through the walls?]
-- **Printing instead of machining.** [Why: faster iterations, a complex shape? Which material?]
-- **Transducer position.** [What decided where the transducer goes?]
-
-## What went wrong
-
-[One real story from testing: a leak, a crack, a fit problem, and how you fixed it in the next version.]
-
-## How I tested it
-
-[Pressure or dunk tests before putting the PCB inside? How deep does the vehicle go?]
+- **An off-the-shelf waterproof tube.** We bought Blue Robotics tubes, which seal with O-rings, instead of making our own enclosure. The PCB goes inside.
+- **A clamping mechanism I designed.** I rapid-prototyped clamps that hold on to both the tube and the sub's frame, and mounted the housing on the back of the sub.
+- **A sled that sends the wiring down.** The PCB sits on a sled inside the tube, designed so the cables run downward through an underwater connector and on to the computer box. The same connector carries the PCB's power and its data.
 
 ## Results
 
-The housing has been through more than 6 months of underwater mission testing, with design improvements between rounds.
-
-## Next time
-
-[What would you change with two more weeks?]
+The housing and its wiring went through more than six months of underwater mission testing and worked very well, giving the team its underwater link between the sub and the boat.
