@@ -37,10 +37,6 @@ Not published. Your second round of notes and photos is on the site now. The sit
 - Did you design the clamps in Fusion 360?
 - A photo with the PCB sled and end caps in place would help.
 
-**Toothpick dispenser**
-- Which course? Solo or team? How does the wheel isolate a single toothpick?
-- A render or one drawing sheet for the cover.
-
 ## Site-wide
 - About page: one sentence on what you want to learn next (removed until you write it).
 - Optional: a headshot.
